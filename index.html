@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+
+  <link rel="stylesheet" href="style.css">
+
+    <script src="todo.js"></script>
+</head>
+<body>
+ <div class="container">
+        <h1> To Do List</h1>
+        
+        <ul id="todo"></ul>
+        
+        <form id="form"> 
+            <input type="text" id="item" placeholder="Yeni görev ekleyin..." required> 
+            <button type="submit">Kaydet</button>
+        </form>
+        
+        <button class="clear-all-btn" onclick="clearAllTasks()">
+            🗑️ Tüm Görevleri Temizle
+        </button>
+        
+        <div class="info-box">
+            <strong>✅ Özellikler:</strong>
+            <ul>
+                <li>Görevler LocalStorage'da kayıtlı</li>
+                <li>Her görevin yanında sil butonu</li>
+                <li>Tüm görevleri tek butonla temizleme</li>
+                <li>Boş görev eklenemez</li>
+            </ul>
+        </div>
+    </div>
+</button>
+</body>
+</html>
